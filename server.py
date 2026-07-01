@@ -2,8 +2,8 @@ from flask import Flask, render_template, request
 import requests
 import smtplib
 
-my_email = "flamesdlreyes@gmail.com"
-password = "shdyaoqdoqbpkeyk"
+my_email = ""
+password = ""
 
 posts = requests.get("https://api.npoint.io/3c431af45cddcb993f3d").json()
 
